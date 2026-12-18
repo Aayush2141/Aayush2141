@@ -1,21 +1,20 @@
-<div align="center">
-  <img src="Animated%20Moonlit%20Mountain%20Comet.gif"
-       width="100%"
-       alt="Animated fantasy landscape" />
+ <div align="center">
+  <img src="Animated%20Moonlit%20Mountain%20Comet.gif" width="100%" alt="Animated fantasy landscape" />
 </div>
 
 <br/>
- <div align="center">
 
-  <img src="assets/banner.gif" width="100%" alt="Aayush's animated fantasy landscape banner" />
+<div align="center">
 
-  # Hi, I'm Aayush Singh 👋
+<img src="assets/banner.gif" width="100%" alt="Aayush's animated fantasy landscape banner" />
 
-  **Full Stack Developer · B.Tech Student · Open Source Contributor**
+# Hi, I'm Aayush Singh 👋
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=8BA4C9&center=true&vCenter=true&width=500&lines=Building+things+for+the+web.;Exploring+AI+and+backend+engineering.;Learning+System+Design.;Contributing+to+Open+Source." alt="Typing SVG" />
+**Full Stack Developer · B.Tech Student · Open Source Contributor**
 
-  [GitHub](https://github.com/Aayush2141) · [LinkedIn](https://linkedin.com/in/aayush-singh-84580b341) · [LeetCode](https://leetcode.com/u/GpT8M8j0E/)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=8BA4C9&center=true&vCenter=true&width=500&lines=Building+things+for+the+web.;Exploring+AI+and+backend+engineering.;Learning+System+Design.;Contributing+to+Open+Source." alt="Typing SVG" />
+
+[GitHub](https://github.com/Aayush2141) · [LinkedIn](https://linkedin.com/in/aayush-singh-84580b341) · [LeetCode](https://leetcode.com/u/gpt8m8j0e/)
 
 </div>
 
@@ -62,7 +61,7 @@
 
 <div align="center">
 
-<img src="https://leetcard.jacoblin.cool/GpT8M8j0E?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="80%" />
+[![LeetCode Profile](https://img.shields.io/badge/LeetCode-View%20Profile-orange?style=flat-square&logo=leetcode)](https://leetcode.com/u/gpt8m8j0e/)
 
 </div>
 
