@@ -1,3 +1,10 @@
+<div align="center">
+  <img src="Animated%20Moonlit%20Mountain%20Comet.gif"
+       width="100%"
+       alt="Animated fantasy landscape" />
+</div>
+
+<br/>
  <div align="center">
 
   <img src="assets/banner.gif" width="100%" alt="Aayush's animated fantasy landscape banner" />
